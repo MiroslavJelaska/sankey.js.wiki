@@ -1,5 +1,5 @@
 1. [Home](https://github.com/MiroslavJelaska/sankey.js/wiki)
-2. How to use?
+2. [How to use?](https://github.com/MiroslavJelaska/sankey.js/wiki/2.-How-to-use%3F)
    
     1. Setup
 
