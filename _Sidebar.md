@@ -1,4 +1,4 @@
-1. Home
+1. [Home](https://github.com/MiroslavJelaska/sankey.js/wiki)
 2. How to use?
    
     1. Setup
