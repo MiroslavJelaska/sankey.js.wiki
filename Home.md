@@ -5,7 +5,7 @@ For high overview take a look at [📃 README.md](https://github.com/MiroslavJel
 # How does using sankey.js look like?
 High level overview of how to use and how does it work.
 
-Points __from 1 to 3__ are important for those __interested in using__ this library and will be extensively covered in the chapter "2. How to use?". Points __from 3 to 12__ give a hint of __inner workings__. More details can be found in chapter "3. Hot it works?".
+Points __from 1 to 3__ are important for those __interested in using__ this library and will be extensively covered in the chapter "2. How to use?". Points __from 4 to 12__ give a hint of __inner workings__. More details can be found in chapter "3. Hot it works?".
 
 ### How to use?
 | # | Step details |
