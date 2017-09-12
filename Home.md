@@ -5,7 +5,7 @@ For high overview visit take a look at [📃 README.md](https://github.com/Miros
 # How does it work?
 | # | Step details |
 | - | ------------ |
-| 1 | __Initial setup__ <ol><li>Load sankey.js and its dependancies</li><li>Define custom entities by extending _sankey.EntityBase_</li><li>Define custom shapes by extending _sankey.ShapeBase_ (Shapes are visual representation of entities)</li><li>Define _options_ (i.e. settings)</li><li>Load SVG images (only if they are needed for shapes)</li><li>Define d3.js _canvas_ that will be used for rendering</li></ol>|
+| 1 | __Initial setup__ <ol><li>Load sankey.js and its dependancies. [More about dependacies](https://github.com/MiroslavJelaska/sankey.js/wiki#details-about-dependancies)</li><li>Define custom entities by extending _sankey.EntityBase_</li><li>Define custom shapes by extending _sankey.ShapeBase_ (Shapes are visual representation of entities)</li><li>Define _options_ (i.e. settings)</li><li>Load SVG images (only if they are needed for shapes)</li><li>Define d3.js _canvas_ that will be used for rendering</li></ol>|
 | 2 | Create new _ModelManager()_ and use it to build your model. |
 | 3 | Pass your model to _sankey.renderModel(model, canvas, options)_. |
 | inside _renderModel_ | _What follows is execution order which you do *not need to know* in order to use this library._ |
