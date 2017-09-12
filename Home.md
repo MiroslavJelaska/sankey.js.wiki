@@ -7,11 +7,16 @@ High level overview of how to use and how does it work.
 
 Points __from 1 to 3__ are important for those __interested in using__ this library and will be extensively covered in the chapter "2. How to use?". Points __from 3 to 12__ give a hint of __inner workings__. More details can be found in chapter "3. Hot it works?".
 
+### How to use?
 | # | Step details |
 | - | ------------ |
 | 1 | __Initial setup__ <ol><li>Load sankey.js and its dependancies. [More about dependacies](https://github.com/MiroslavJelaska/sankey.js/wiki#details-about-dependancies)</li><li>Define custom entities by extending _sankey.EntityBase_</li><li>Define custom shapes by extending _sankey.ShapeBase_ (Shapes are visual representation of entities)</li><li>Define _options_ (i.e. settings)</li><li>Load SVG images (only if they are needed for shapes)</li><li>Define d3.js _canvas_ that will be used for rendering</li></ol>|
 | 2 | Create new _ModelManager()_ and use it to build your model. |
 | 3 | Pass your model to _sankey.renderModel(model, canvas, options)_. |
+
+### How it works?
+| # | Step details |
+| - | ------------ |
 | inside _renderModel_ | _What follows is execution order which you do *not need to know* in order to use this library._ |
 | 4 | Model is validated. |
 | 5 | Entities are partitioned from model graph into columns of render graph.  |
