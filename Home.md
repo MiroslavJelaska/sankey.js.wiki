@@ -2,7 +2,11 @@ In this wiki you can find usage and implementation details.
 
 For high overview take a look at [📃 README.md](https://github.com/MiroslavJelaska/sankey.js).
 
-# How does it work?
+# How does using sankey.js look like?
+High level overview of how to use and how does it work.
+
+Points __from 1 to 3__ are important for those __interested in using__ this library and will be extensively covered in the chapter "2. How to use?". Points __from 3 to 12__ give a hint of __inner workings__. More details can be found in chapter "3. Hot it works?".
+
 | # | Step details |
 | - | ------------ |
 | 1 | __Initial setup__ <ol><li>Load sankey.js and its dependancies. [More about dependacies](https://github.com/MiroslavJelaska/sankey.js/wiki#details-about-dependancies)</li><li>Define custom entities by extending _sankey.EntityBase_</li><li>Define custom shapes by extending _sankey.ShapeBase_ (Shapes are visual representation of entities)</li><li>Define _options_ (i.e. settings)</li><li>Load SVG images (only if they are needed for shapes)</li><li>Define d3.js _canvas_ that will be used for rendering</li></ol>|
