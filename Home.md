@@ -28,4 +28,4 @@ Has following dependancies:
 
 | 👉 Note|
 | ------ |
-|Currently they are not automatically imported using __bower__ or __npm__. Include them from your local file system or CDN.|
+|Currently dependancies are not automatically imported using __bower__ or __npm__. Include them from your local file system or CDN.|
