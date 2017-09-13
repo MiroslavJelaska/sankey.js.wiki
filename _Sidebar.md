@@ -1,4 +1,4 @@
-1. [Home](../../wiki)
+1. [Home](../wiki)
 2. [How to use?](../../wiki/2.-How-to-use%3F)
    
     1. [Initial Setup](../../wiki/Initial-setup)
