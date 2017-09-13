@@ -1,4 +1,4 @@
-All possible options fields can be found in the example option below. Each of those will be explained more details .
+All possible option fields can be found in the example option below. Each of those will be explained more details .
 
 ```javascript
 const options = {
