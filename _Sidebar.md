@@ -3,7 +3,7 @@
    
     1. [Initial Setup](../../wiki/Initial-setup)
     2. [Custom entities and shapes](../../wiki/Custom-entities-and-shapes)
-    3. Options (Settings)
+    3. [Options (Settings)](../../wiki/Options-(Settings))
     4. SVG images
     5. d3.js canvas
     6. Model management
