@@ -8,3 +8,6 @@ Has following dependancies:
 | 👉 Note|
 | ------ |
 |Currently dependancies are not automatically imported using __bower__ or __npm__. Include them from your local file system or CDN.|
+
+***
+[⬅️  2. How to use?](../wiki/2.-How-to-use%3F) ✥ [2.ii.Custom entities and shapes ➡️](../wiki/Custom-entities-and-shapes)
