@@ -1,4 +1,4 @@
-## 1. Load sankey.js and its dependancies.
+## Load sankey.js and its dependancies.
 Has following dependancies:
    * [🔗 d3.js](https://d3js.org/) - Used for loading SVG images, rendering SVG nodes&links. 
    * [🔗 lodash](https://lodash.com/)  - Utility library used to at some occasions to write more elegant.
