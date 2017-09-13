@@ -1,1 +1,43 @@
-.
+## Entities
+All entities must extend _EntityBase_ class. _EntityBase_ base constructor will provide uniq id to each instance. This is helpful for bridging between entities and shapes because both will share common id if they are related.
+
+```javascript
+export default class EntityBase {
+    constructor(){
+        this.id = Symbol('Vertex');
+    }
+}
+```
+This is how you extend your class with _EntityBase_
+```javascript
+export default class Station extends sankey.EntityBase {
+    constructor(label, efficiencyLevel, efficiencyRelativeAmountLabel){
+        super();
+        this._label = label;
+        this._efficiencyLevel = efficiencyLevel;
+        this._efficiencyRelativeAmountLabel = efficiencyRelativeAmountLabel;
+    }
+    get label() { return this._label; }
+    get efficiencyLevel() { return this._efficiencyLevel; }
+    get efficiencyRelativeAmountLabel() { return this._efficiencyRelativeAmountLabel; }
+}
+```
+Feel free to add any custom properties or methods. Here _Station_ defines three custom properties _label_, _efficiencyLevel_, and _efficiencyRelativeAmountLabel_.
+
+## Shapes
+All shapes extend _BaseShape_ class.
+
+## Bridging between entities and shapes
+Available options will be discussed in another wiki page but it is appropriate to mention here how to bridge between entities and shapes. Inside _options_ add property _entityToShapeMap_ which will have functions that map Entity → Shape. Class name is used as a key value for this map (dictionary).
+```javascript
+const options = {
+    // Other definitions
+    entityToShapeMap: {
+        'Buffer':  entity => new BufferShape(entity.id, entity.label, entity.efficiencyLevel),
+        'Drain':   entity => new DrainShape(entity.id),
+        'Source':  entity => new SourceShape(entity.id),
+        'Station': entity => new StationShape(entity.id, entity.label, entity.efficiencyLevel, entity.efficiencyRelativeAmountLabel),
+    },
+    // Other definitions
+};
+```
