@@ -38,3 +38,13 @@ const options = {
     }
 };
 ```
+
+### layout.alignToOtherElementsInTheSameColumn
+| left | center |
+| -- | -- | 
+| ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/column-alignment-left.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/column-alignment-center.svg)|
+
+### layout.verticalDistributionToCanvas
+| top | center |
+| -- | -- | 
+| ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/vertical-distribution-top.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/vertical-distribution-center.svg)|
