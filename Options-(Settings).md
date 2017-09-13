@@ -101,13 +101,15 @@ When _color_ field is defined gradient will not be rendered. On the other hand t
     }
 ```
 
+| monochromatic | two colored gradient |
+| -- | -- | 
+| <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/monochromatic.svg" width="50%"/> | <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/two-colored-gradients.svg" width="50%"/> |
+
 | 👉 Note|
 | ------ |
 |Currently _EfficiencyLevel_ enumeration is baked-in _sankey.js_ but it should not pose a problem to make one of your own with more levels or multiple coloured gradient combinations. If that's something that you would like to do. |
 
-| monochromatic | two colored gradient |
-| -- | -- | 
-| <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/monochromatic.svg" width="50%"/> | <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/two-colored-gradients.svg" width="50%"/> |
+By setting _maxWidth_ you define what will be total height of the link that represents 100% of the value. The widht of outgoing flows is then simple to calculate. It is ```edge.intensity * options.link.maxWidth```. Opacity (aka transparency, Alpha) is defined by _opacity_ and accepts numerical values in the range [0.0, 1.0].
 
 <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/flow-height-split.svg" width="50%"/>
 
