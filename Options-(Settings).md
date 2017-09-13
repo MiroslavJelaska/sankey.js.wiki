@@ -40,16 +40,43 @@ const options = {
 ```
 
 ### layout.alignToOtherElementsInTheSameColumn
+Shapes that are in the same column can be aligned either to the left side or by center. Center finds the wides element in the column and centers the rest according to it.
+
 | left | center |
 | -- | -- | 
 | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/column-alignment-left.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/column-alignment-center.svg)|
 
 ### layout.verticalDistributionToCanvas
+Shapes can be vericaly distributed either by top or center.
+
+_top_ alignment aigns all shapes from the same row to the top. margin.top is applied between rows, not shapes from the same column.
+
+_center_ alignment finds the tallest column and takes line that goes through it for reference. That line is center line and all other columns adjust according to it.
+
 | top | center |
 | -- | -- | 
 | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/vertical-distribution-top.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/vertical-distribution-center.svg)|
 
 ### window.margin & shape.margin
+There are four available margins:
+```javascript
+{
+   window: {
+        margin: {
+            top: {number},
+            left: {number}
+        }
+    },
+    shape: {
+        margin: {
+            top: {number},
+            right: {number},
+        }
+    }
+}
+```
+_window_ margins determine distance of rendered shapes from edges of the window. _shape_ margins define distances among adjacent shapes.
+
 ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/margines.svg)
 
 ### link
