@@ -2,10 +2,10 @@
 Entities will be used inside your model and later used for creating shapes. Entities are nodes inside your model. All entities must extend _EntityBase_ class. 
 
 ### EntityBase class
-_EntityBase_ base constructor will just provide uniq id to each instance.
 #### Definitions
 | Title | Description |
 | ---- | ----|
+| constructor() | Base constructor will just provide uniq id to each instance. |
 | id |  Not only useful for uniquely identifying entities but also helpful for bridging between entities and shapes because both will share common id if they are related. |
 #### Source code
 ```javascript
