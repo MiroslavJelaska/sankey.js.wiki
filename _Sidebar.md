@@ -1,7 +1,7 @@
 1. [Home](../wiki)
 2. [How to use?](../../wiki/2.-How-to-use%3F)
    
-    1. [Initial Setup](../../wiki/Initial-setup)
+    1. [Initial Setup](../wiki/Initial-setup)
     2. [Custom entities and shapes](../../wiki/Custom-entities-and-shapes)
     3. [Options (Settings)](../../wiki/Options-(Settings))
     4. [SVG images for shapes](../../wiki/SVG-images-for-shapes)
