@@ -56,3 +56,6 @@ const options = {
 | monochromatic | two colored gradient |
 | -- | -- | 
 | <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/monochromatic.svg" width="50%"/> | <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/two-colored-gradients.svg" width="50%"/> |
+
+***
+[⬅️  2.ii. Custom entities and shapes](../wiki/Options-(Settings)) ✥ [2.iv. SVG images for shapes ➡️](../wiki/SVG-images-for-shapes)
