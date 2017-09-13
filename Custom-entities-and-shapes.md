@@ -2,6 +2,7 @@
 All entities must extend _EntityBase_ class. _EntityBase_ base constructor will provide uniq id to each instance. This is helpful for bridging between entities and shapes because both will share common id if they are related.
 
 ```javascript
+// ./sankey/src/js/model/EntityBase.js
 export default class EntityBase {
     constructor(){
         this.id = Symbol('Vertex');
@@ -10,6 +11,7 @@ export default class EntityBase {
 ```
 This is how you extend your class with _EntityBase_
 ```javascript
+// ./preview/src/js/entities/Station.js
 export default class Station extends sankey.EntityBase {
     constructor(label, efficiencyLevel, efficiencyRelativeAmountLabel){
         super();
@@ -30,6 +32,7 @@ All shapes extend _BaseShape_ class.
 ## Bridging between entities and shapes
 Available options will be discussed in another wiki page but it is appropriate to mention here how to bridge between entities and shapes. Inside _options_ add property _entityToShapeMap_ which will have functions that map Entity → Shape. Class name is used as a key value for this map (dictionary).
 ```javascript
+// ./preview/src/js/main.js
 const options = {
     // Other definitions
     entityToShapeMap: {
