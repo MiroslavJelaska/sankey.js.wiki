@@ -55,4 +55,4 @@ const options = {
 ### link
 | monochromatic | two colored gradient |
 | -- | -- | 
-| ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/monochromatic.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/two-colored-gradients.svg)|
+| <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/monochromatic.svg" width="50%"/> | <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/two-colored-gradients.svg" width="50%"/> |
