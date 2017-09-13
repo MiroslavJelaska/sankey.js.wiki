@@ -10,7 +10,7 @@ Points __from 1 to 3__ are important for those __interested in using__ this libr
 ### How to use?
 | # | Step details |
 | - | ------------ |
-| 1 | __Initial setup__ <ol><li>Load sankey.js and its dependancies. [More about dependacies](https://github.com/MiroslavJelaska/sankey.js/wiki#details-about-dependancies)</li><li>Define custom entities by extending _sankey.EntityBase_</li><li>Define custom shapes by extending _sankey.ShapeBase_ (Shapes are visual representation of entities)</li><li>Define _options_ (i.e. settings)</li><li>Load SVG images (only if they are needed for shapes)</li><li>Define d3.js _canvas_ that will be used for rendering</li></ol>|
+| 1 | __Initial setup__ <ol><li>[Load sankey.js and its dependancies.](https://github.com/MiroslavJelaska/sankey.js/wiki/Initial-setup#details-about-dependancies)</li><li>Define custom entities by extending _sankey.EntityBase_</li><li>Define custom shapes by extending _sankey.ShapeBase_ (Shapes are visual representation of entities)</li><li>Define _options_ (i.e. settings)</li><li>Load SVG images (only if they are needed for shapes)</li><li>Define d3.js _canvas_ that will be used for rendering</li></ol>|
 | 2 | Create new _ModelManager()_ and use it to build your model. |
 | 3 | Pass your model to _sankey.renderModel(model, canvas, options)_. |
 
@@ -28,13 +28,4 @@ Points __from 1 to 3__ are important for those __interested in using__ this libr
 | 11 | If options ask for lines with gradients, initial monochromatic lines are replaced by gradient ones. Link metadata is used for rendering. |
 | 12 | All shapes are rendered on _canvas_. This does not include links. They have were already rendered in previous step. |
 
-# Details about dependancies
-Has following dependancies:
-   * [🔗 d3.js](https://d3js.org/) - Used for loading SVG images, rendering SVG nodes&links. 
-   * [🔗 lodash](https://lodash.com/)  - Utility library used to at some occasions to write more elegant.
-   * [🔗 js-enumeration](https://github.com/MiroslavJelaska/js-enumeration) - Small library which makes handling enumerations easier.
 
-
-| 👉 Note|
-| ------ |
-|Currently dependancies are not automatically imported using __bower__ or __npm__. Include them from your local file system or CDN.|
