@@ -48,3 +48,11 @@ const options = {
 | top | center |
 | -- | -- | 
 | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/vertical-distribution-top.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/vertical-distribution-center.svg)|
+
+### window.margin & shape.margin
+[](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/margines.svg)
+
+### link
+| monochromatic | two colored gradient |
+| -- | -- | 
+| ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/monochromatic.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/two-colored-gradients.svg)|
