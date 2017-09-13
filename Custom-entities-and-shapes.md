@@ -102,8 +102,8 @@ const stationSvgIdCode = {
     [sankey.EfficiencyLevel.Low]:    '#station-low',
     [sankey.EfficiencyLevel.Medium]: '#station-medium',
     [sankey.EfficiencyLevel.High]:   '#station-high',
-    [undefined]:              '#station-not-available',
-    [null]:                   '#station-not-available',
+    [undefined]:                     '#station-not-available',
+    [null]:                          '#station-not-available',
 };
 
 export default class Station extends sankey.ShapeBase {
@@ -154,6 +154,8 @@ export default class Station extends sankey.ShapeBase {
     }
 }
 ```
+In _preview_ project SVG images are preloaded and afterwards used by adding [<use> SVG tag]
+(https://developer.mozilla.org/en-US/docs/Web/SVG/Element/use) and id of the SVG image. _#station-low_ is one example of SVG symbol id. SVG images are chosen depending on the EfficiencyLevel and that's why there is a map _stationSvgIdCode_ defined.  
 
 # Bridging between entities and shapes
 Available options will be discussed in another wiki page but it is appropriate to mention here how to bridge between entities and shapes. Inside _options_ add property _entityToShapeMap_ which will have functions that map Entity → Shape. Class name is used as a key value for this map (dictionary).
