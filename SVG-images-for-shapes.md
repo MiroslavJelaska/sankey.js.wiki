@@ -25,4 +25,4 @@ window.onload = init;
 ```
 
 ***
-[⬅️ Options (Settings)](../wiki/Options-(Settings)) ✥ [d3.js canvas ➡️](../wiki/d3.js-canvas)
+[⬅️ 2.iii. Options (Settings)](../wiki/Options-(Settings)) ✥ [ 2.v. d3.js canvas ➡️](../wiki/d3.js-canvas)
