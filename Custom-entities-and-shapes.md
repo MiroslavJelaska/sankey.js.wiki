@@ -1,6 +1,13 @@
-## Entities
-All entities must extend _EntityBase_ class. _EntityBase_ base constructor will provide uniq id to each instance. This is helpful for bridging between entities and shapes because both will share common id if they are related.
+# Entities
+Entities will be used inside your model and later used for creating shapes. Entities are nodes inside your model. All entities must extend _EntityBase_ class. 
 
+### EntityBase class
+_EntityBase_ base constructor will just provide uniq id to each instance.
+#### Definitions
+| Title | Description |
+| ---- | ----|
+| id |  Not only useful for uniquely identifying entities but also helpful for bridging between entities and shapes because both will share common id if they are related. |
+#### Source code
 ```javascript
 // ./sankey/src/js/model/EntityBase.js
 export default class EntityBase {
@@ -9,7 +16,10 @@ export default class EntityBase {
     }
 }
 ```
+
+### Creating custom entities
 This is how you extend your class with _EntityBase_
+
 ```javascript
 // ./preview/src/js/entities/Station.js
 export default class Station extends sankey.EntityBase {
@@ -26,10 +36,10 @@ export default class Station extends sankey.EntityBase {
 ```
 Feel free to add any custom properties or methods. Here _Station_ defines three custom properties _label_, _efficiencyLevel_, and _efficiencyRelativeAmountLabel_.
 
-## Shapes
+# Shapes
 All shapes extend _BaseShape_ class.
 
-## Bridging between entities and shapes
+# Bridging between entities and shapes
 Available options will be discussed in another wiki page but it is appropriate to mention here how to bridge between entities and shapes. Inside _options_ add property _entityToShapeMap_ which will have functions that map Entity → Shape. Class name is used as a key value for this map (dictionary).
 ```javascript
 // ./preview/src/js/main.js
