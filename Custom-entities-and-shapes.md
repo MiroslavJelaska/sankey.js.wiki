@@ -39,6 +39,27 @@ Feel free to add any custom properties or methods. Here _Station_ defines three 
 # Shapes
 All shapes extend _BaseShape_ class.
 
+### ShapeBase class
+By extending a class with _ShapeBase_ you can identify each entity instance with its visual representation i.e. shape. Besides uniq identification _ShapeBase_ provides useful properties and methods used for layouting.
+#### Definitions
+| Title | Description |
+| ---- | ----|
+| id()|  Useful for uniquely identifying entities and bridging between entities and shapes. |
+| width() ||
+| height() ||
+|() ||
+|() ||
+
+#### Source code
+```javascript
+// ./sankey/src/js/model/EntityBase.js
+export default class EntityBase {
+    constructor(){
+        this.id = Symbol('Vertex');
+    }
+}
+```
+
 # Bridging between entities and shapes
 Available options will be discussed in another wiki page but it is appropriate to mention here how to bridge between entities and shapes. Inside _options_ add property _entityToShapeMap_ which will have functions that map Entity → Shape. Class name is used as a key value for this map (dictionary).
 ```javascript
