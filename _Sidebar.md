@@ -1,8 +1,8 @@
-1. [Home](https://github.com/MiroslavJelaska/sankey.js/wiki)
-2. [How to use?](https://github.com/MiroslavJelaska/sankey.js/wiki/2.-How-to-use%3F)
+1. [Home](../../wiki)
+2. [How to use?](../../wiki/2.-How-to-use%3F)
    
-    1. [Initial Setup](https://github.com/MiroslavJelaska/sankey.js/wiki/Initial-setup)
-    2. Custom entities and shapes
+    1. [Initial Setup](../../wiki/Initial-setup)
+    2. [Custom entities and shapes](../../wiki/Custom-entities-and-shapes)
     3. Options (Settings)
     4. SVG images
     5. d3.js canvas
@@ -11,4 +11,4 @@
 
 3. How it works?
     
-    1. [Helpful resources](https://github.com/MiroslavJelaska/plv.js/wiki/Helpful-resources)
+    1. [Helpful resources](../../wiki/Helpful-resources)
