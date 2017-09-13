@@ -44,18 +44,50 @@ By extending a class with _ShapeBase_ you can identify each entity instance with
 #### Definitions
 | Title | Description |
 | ---- | ----|
+| constructor(id, width, height) | id should match entitys id that this shape represents. Width and height are total dimensions of the drawing that will be made. That's sometimes width and height of an SVG image that is used for that shape. |
 | id()|  Useful for uniquely identifying entities and bridging between entities and shapes. |
-| width() ||
-| height() ||
-|() ||
-|() ||
+| width() | Returns width of shape. |
+| height() | Returns height of shape. |
+| Render() | Method that has no implementations. Every shape class that extends _ShapeBase_ class should provide its own implementation. |
+| SetLocation(x, y) | Sets location at _x_ and _y_. |
+| GetBoundingBox() | Gets bounding box (i.e. rectangle) points (x1, y1, x2, y2) where (x1, y1) represents upper left corner and (x2, y2) lower right corner. |
+| Translate(deltaX, deltaY) | Translates shape for _deltaX_ in x direction and _deltaY_ in y direction. |
 
 #### Source code
 ```javascript
-// ./sankey/src/js/model/EntityBase.js
-export default class EntityBase {
-    constructor(){
-        this.id = Symbol('Vertex');
+// ./sankey/src/js/visualisations/ShapeBase.js
+export default class ShapeBase{
+    constructor(id, width, height){
+        this._id = id;
+        this._width = width;
+        this._height = height;
+        this.x = 0;
+        this.y = 0;
+    }
+
+    get id() { return this._id; }
+    get width() { return this._width; }
+    get height() { return this._height; }
+
+    Render() { }
+
+    SetLocation(x, y){
+        this.x = x;
+        this.y = y;
+    }
+
+    GetBoundingBox(){
+        return {
+            x1: this.x,
+            y1: this.y,
+            x2: this.x + this.width,
+            y2: this.y + this.height,
+        };
+    }
+
+    Translate(deltaX, deltaY){
+        this.x = this.x + deltaX;
+        this.y = this.y + deltaY;
     }
 }
 ```
