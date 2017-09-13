@@ -172,3 +172,6 @@ const options = {
     // Other definitions
 };
 ```
+
+***
+[⬅️ 2.i. Loading scripts](../wiki/Initial-setup) ✥ [2.iii. Options (Settings) ➡️](../wiki/Options-(Settings))
