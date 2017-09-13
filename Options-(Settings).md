@@ -80,6 +80,31 @@ _window_ margins determine distance of rendered shapes from edges of the window.
 ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/margines.svg)
 
 ### link
+Links can be either as monochromatic or two colour gradient. Colours can be used to indicate relative intensity of flow from one node to another. To set monochromatic colour just define _color_, like so...
+
+```javascript
+    link: {
+        color: 'blue',
+        maxWidth: 46,
+        opacity: 0.65,
+    }
+```
+When _color_ field is defined gradient will not be rendered. On the other hand to define colour of gradients on both sides by defining these mappings:
+
+``` javascript
+    colorCodeForLevel: {
+        [sankey.EfficiencyLevel.Low]:    '#F60A20',
+        [sankey.EfficiencyLevel.Medium]: '#FF7F00',
+        [sankey.EfficiencyLevel.High]:   '#8fb239',
+        [undefined]:                     'gray',
+        [null]:                          'gray'
+    }
+```
+
+| 👉 Note|
+| ------ |
+|Currently _EfficiencyLevel_ enumeration is baked-in _sankey.js_ but it should not pose a problem to make one of your own with more levels or multiple coloured gradient combinations. If that's something that you would like to do. |
+
 | monochromatic | two colored gradient |
 | -- | -- | 
 | <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/monochromatic.svg" width="50%"/> | <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/two-colored-gradients.svg" width="50%"/> |
