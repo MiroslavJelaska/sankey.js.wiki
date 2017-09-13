@@ -31,5 +31,5 @@ Points __from 1 to 3__ are important for those __interested in using__ this libr
 
 ***
 
-[2. How to use?▶️](../wiki/2.-How-to-use%3F)
+[2. How to use? ➡️](../wiki/2.-How-to-use%3F)
 
