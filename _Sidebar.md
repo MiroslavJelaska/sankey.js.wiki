@@ -14,4 +14,4 @@
     * [Partitioning the model](../wiki/Partitioning-the-model)
     * [Normalization](../wiki/Normalization)
     * [Link templating and gradients](../wiki/Link-templating-and-gradients)
-    * [Helpful resources](../../wiki/Helpful-resources)
+    * [Helpful resources](../wiki/Helpful-resources)
