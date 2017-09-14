@@ -19,7 +19,7 @@ flowGroup
 And this is result in the SVG itself.
 ```svg
 <path 
- d="{{ some path parameters}}" 
+ d="{{some path parameters}}" 
  class="flow" 
  data-gradient-start="#8fb239" 
  data-gradient-end="#8fb239" 
