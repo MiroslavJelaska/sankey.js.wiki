@@ -13,7 +13,7 @@ Lets assume that are nodes B and C which are in the same column. C has a flow to
 
 ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/normalization-before.svg)
 
-In this case we pick one of those two and then move it to a newly added column on the right. But there is one additional thing in that process. Since we want to preserve vertical positions of the nodes we insert imaginary nodes. Imaginary nodes only have bounding box/dimensions but do not contain any business data. Imaginary nodes are just space fillers.
+In this case we pick one of those two and then move it to a newly added column on the right. But there is one additional thing in that process. Since we want to preserve vertical positions of the nodes we insert imaginary nodes. Imaginary nodes only have bounding box/dimensions but do not contain any business data nor are rendering any content. Imaginary nodes are just space fillers. To make a point more clear, on the image below there are  rectangles with red border on places where these __invisible nodes__ would be.
 
 ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/normalization-after.svg)
 
