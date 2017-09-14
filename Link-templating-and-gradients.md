@@ -30,3 +30,6 @@ And this is result in the SVG itself.
  fill="none" 
  style="stroke-opacity: 0.65;"></path>
 ```
+
+Then when _renderGradients(svg, options)_ is called it will take path metadata into account. Gradient start and end colour, intensity, and maximum height of flow are defined in metadata.
+_renderGradients(svg, options)_ will eventually slice path into small rectangles and apply interpolated colour gradient to each one of them making an illusion of continuous line with gradient along it.
