@@ -15,3 +15,5 @@ Provides a way to build graph model from custom entities while keeping data inte
 | IsValid()| . |
 | Get(id) | Gets vertex by vertex _id_. |
 
+***
+[⬅️ 2.v. d3.js canvas](../wiki/d3.js-canvas) ✥ [ 2.vii. Render ➡️](../wiki/Render)
