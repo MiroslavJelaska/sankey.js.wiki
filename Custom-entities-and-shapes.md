@@ -97,7 +97,6 @@ This is how you extend your class with _ShapeBase_.
 
 ```javascript
 // ./preview/src/js/shapes/Station.js
-
 const stationSvgIdCode = {
     [sankey.EfficiencyLevel.Low]:    '#station-low',
     [sankey.EfficiencyLevel.Medium]: '#station-medium',
