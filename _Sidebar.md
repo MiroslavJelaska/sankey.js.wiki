@@ -1,5 +1,5 @@
-1. [Home](../wiki)
-2. [How to use?](../wiki/2.-How-to-use%3F)
+1. [Home 📖](../wiki)
+2. [How to use? 🔩](../wiki/2.-How-to-use%3F)
    
     1. [Loading scripts](../wiki/Initial-setup)
     2. [Custom entities and shapes](../wiki/Custom-entities-and-shapes)
@@ -9,7 +9,7 @@
     6. [Model management](../wiki/Model-management)
     7. [Render](../wiki/Render)
 
-3. [How it works?](../wiki/How-it-works%3F)
+3. [How it works? 💡](../wiki/How-it-works%3F)
     
     * [Partitioning the model](../wiki/Partitioning-the-model)
     * [Normalization](../wiki/Normalization)
