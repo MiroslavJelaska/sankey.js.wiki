@@ -9,7 +9,7 @@
     6. [Model management](../wiki/Model-management)
     7. [Render](../wiki/Render)
 
-3. How it works?
+3. [How it works?](../wiki/How-it-works%3F)
     
     * Partitioning the model
     * Normalization
