@@ -1,4 +1,4 @@
-### class sankey.ModelManager
+## class sankey.ModelManager
 Provides a way to build graph model from custom entities while keeping data integrity in check.
 #### Definitions
 | Title | Description |
@@ -15,7 +15,7 @@ Provides a way to build graph model from custom entities while keeping data inte
 | IsValid() | Every time a new vertex or new edge is registered an integrity check is done as part of preconditions. But there are some things that can only be validated on the very end of model building. _IsValid()_ does validations which can only be done when you are confident that you don't want to register any additional vertex or edge. An example of such validation is to make sure model has exactly one source  (start) vertex. |
 | Get(id) | Gets vertex by vertex _id_. |
 
-### Model management
+## Model management
 Model management process can be described with these steps:
 1. Create new ModelManager
 2. Create Entities
