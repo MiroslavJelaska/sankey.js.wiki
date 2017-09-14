@@ -116,4 +116,8 @@ modelManager.AddEdges(edges);
 ```
 
 ***
-[⬅️ 2.v. d3.js canvas](../wiki/d3.js-canvas) ✥ [ 2.vii. Render ➡️](../wiki/Render)
+<p align="center">
+<a href="../wiki/d3.js-canvas">⬅️ d3.js canvas (2.v.)</a> 
+💈 
+<a href="../wiki/Render"> Render (2.vii.) ➡️ </a>
+</p>
