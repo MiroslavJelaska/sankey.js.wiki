@@ -12,6 +12,6 @@
 3. [How it works?](../wiki/How-it-works%3F)
     
     * [Partitioning the model](../wiki/Partitioning-the-model)
-    * Normalization
+    * [Normalization](../wiki/Normalization)
     * Link templating and gradients
     * [Helpful resources](../../wiki/Helpful-resources)
