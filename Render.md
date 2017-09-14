@@ -11,4 +11,7 @@ window.onload = init;
 ```
 
 ***
-[⬅️ 2.vi. Model management](../wiki/Model-management)
+<p align="center">
+<a href="../wiki/Model-management">⬅️ Model management(2.vi.)</a> 
+💈 
+</p>
