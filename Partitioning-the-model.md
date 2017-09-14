@@ -7,3 +7,5 @@ Partitioning model into columns for further manipulation and finally rendering c
 | 3 | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/bfs-03-model.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/bfs-03-partitions.svg) |
 | 4 | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/bfs-04-model.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/bfs-04-partitions.svg) |
 | 5 | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/bfs-05-model.svg) | ![](https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/bfs-05-partitions.svg) |
+
+In final step, 5th step, we get final result of partitioning. But we are not done yet. Nodes G and H from 4th column require normalisation. What does normalisation mean in our case and how to apply it find out in [Normalization](../wiki/Normalization).
