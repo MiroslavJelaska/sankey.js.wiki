@@ -1,8 +1,8 @@
 # How it works?
 This chapter will not go into every aspect of implementation. Only most imporant concepts will be covered, and those are:
-* Partitioning the model
-* Normalization
-* Link templating and gradients
+* [Partitioning the model](../wiki/Partitioning-the-model)
+* [Normalization](../wiki/Normalization)
+* [Link templating and gradients](../wiki/Link-templating-and-gradients)
 
 The core of sankey.js can be found at _renderModel(productionLineModel, canvas, options)_ function since it comprises of all steps required for visualising a model.
 
