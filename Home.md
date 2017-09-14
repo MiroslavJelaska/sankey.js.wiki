@@ -30,6 +30,8 @@ Points __from 1 to 3__ are important for those __interested in using__ this libr
 
 
 ***
-
-[2. How to use? ➡️](../wiki/2.-How-to-use%3F)
+<p align="center">
+💈 
+<a href="../wiki/2.-How-to-use%3F">How to use? (2.) ➡️ </a>
+</p>
 
