@@ -1,6 +1,7 @@
 If your shapes require SVG images you can either load them manualy as SVG symbols or you can use _sankey.loadSvgImage(imagesPath, ...svgSymbolFilenames)_ for dynamic loading.
 
 ```javascript
+// ./preview/src/js/main.js
 const svgSymbolFilenames =
     ['station-low',
      'station-medium',
