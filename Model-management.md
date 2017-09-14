@@ -32,7 +32,8 @@ const modelManager = new sankey.ModelManager();
 ```
 
 #### 2. Create Entities
-One ModelManager represents one self contained model and provides methods for manipulation.
+Create instances of the entities that you would like to incorporate in the model. If you need a guide on defining custom entities visit [2.ii. Custom entities and shapes](../wiki/Custom-entities-and-shapes).
+
 ```javascript
 // Code from 1. Create new ModelManager
 const source = new SourceEntity();
@@ -62,18 +63,23 @@ const
 ```
 
 ####  3. Register Entities 
+Use _AddVertex(entity, isSource)_ method to add new vertices. 
+Don't forget to define your source node. Model should have exactly one source node. To add node as a source node  set _isSource_ argument to _true_. In other case you can omit this argument altogether.
 
 ```javascript
 // Code from 2. Create Entities
 modelManager.AddVertex(source, true);
 [drain, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, buffer1, buffer2, buffer3]
 .forEach(vertex => modelManager.AddVertex(vertex));
-// Code from 4. Create Edges and 5. Register Edges
+// Code from 4. Create Edges
 ```
 
-#### 4. Create Edges __and__ 5. Register Edges
+#### 4. Create Edges
+Edges are defined as triplets _[fromVertex, toVertex, intensity]_ where _fromVertex_ and _toVertex_ are references to the instances of a class that extends _EntityBase_ class. _intensity_ argument is optional and it is set to 0 by default.
+
+
 ```javascript
-[
+const edges = [
     [source, s1, 1.0],
     [s1, s2, 1.0],
     [s2, buffer1, 1.0],
@@ -97,7 +103,16 @@ modelManager.AddVertex(source, true);
     [buffer3, s12, 0.30],
     [s12, s13, 0.30],
     [s13, drain, 0.30],
-].forEach(edge =>  modelManager.AddEdge(edge));
+];
+// Code from 4. Create Edges
+```
+
+#### 5. Register Edges
+To register edges use _AddEdge(vertexTriplet)_ for single entry, or _AddEdges(vertexTriplets)_ for collection of them.
+```javascript
+// Code from 5. Register Edges
+modelManager.AddEdges(edges);
+// Model is defined and ready for use.
 ```
 
 ***
