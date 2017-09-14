@@ -26,4 +26,8 @@ window.onload = init;
 ```
 
 ***
-[⬅️ 2.iii. Options (Settings)](../wiki/Options-(Settings)) ✥ [ 2.v. d3.js canvas ➡️](../wiki/d3.js-canvas)
+<p align="center">
+<a href="../wiki/Options-(Settings)">⬅️ Options (Settings) (2.iii.)</a> 
+💈 
+<a href="../wiki/d3.js-canvas">d3.js canvas (2.v.) ➡️ </a>
+</p>
