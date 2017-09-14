@@ -11,4 +11,7 @@
 
 3. How it works?
     
-    1. [Helpful resources](../../wiki/Helpful-resources)
+    * Partitioning the model
+    * Normalization
+    * Link templating and gradients
+    * [Helpful resources](../../wiki/Helpful-resources)
