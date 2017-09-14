@@ -173,4 +173,8 @@ const options = {
 ```
 
 ***
-[⬅️ 2.i. Loading scripts](../wiki/Initial-setup) ✥ [2.iii. Options (Settings) ➡️](../wiki/Options-(Settings))
+<p align="center">
+<a href="../wiki/Initial-setup">⬅️ Loading scripts (2.i.)</a> 
+💈 
+<a href="../wiki/Options-(Settings)">Options (Settings) (2.iii.) ➡️ </a>
+</p>
