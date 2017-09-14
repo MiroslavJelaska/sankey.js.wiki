@@ -10,4 +10,8 @@ Has following dependancies:
 |Currently dependancies are not automatically imported using __bower__ or __npm__. Include them from your local file system or CDN.|
 
 ***
-[⬅️  2. How to use?](../wiki/2.-How-to-use%3F) ✥ [2.ii.Custom entities and shapes ➡️](../wiki/Custom-entities-and-shapes)
+<p align="center">
+<a href="../wiki/2.-How-to-use%3F">⬅️ How to use? (2.)</a> 
+💈 
+<a href="../wiki/Custom-entities-and-shapes">Custom entities and shapes (2.ii.) ➡️ </a>
+</p>
