@@ -101,7 +101,7 @@ When _color_ field is defined gradient will not be rendered. On the other hand t
     }
 ```
 
-| monochromatic | two colored gradient |
+| monochromatic | two coloured gradient |
 | -- | -- | 
 | <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/monochromatic.svg" width="50%"/> | <img src="https://github.com/MiroslavJelaska/sankey.js/blob/master/readme-resources/two-colored-gradients.svg" width="50%"/> |
 
