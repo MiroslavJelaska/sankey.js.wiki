@@ -116,4 +116,8 @@ By setting _maxWidth_ you define what will be total height of the link that repr
 Opacity (aka transparency, Alpha) is defined by _opacity_ and accepts numerical values in the range [0.0, 1.0].
 
 ***
-[⬅️  2.ii. Custom entities and shapes](../wiki/Custom-entities-and-shapes) ✥ [2.iv. SVG images for shapes ➡️](../wiki/SVG-images-for-shapes)
+<p align="center">
+<a href="../wiki/Custom-entities-and-shapes">⬅️ Custom entities and shapes (2.ii.)</a> 
+💈 
+<a href="../wiki/SVG-images-for-shapes">SVG images for shapes (2.iv.) ➡️ </a>
+</p>
