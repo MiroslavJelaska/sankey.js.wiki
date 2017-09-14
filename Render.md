@@ -9,3 +9,6 @@ function init(){
 }
 window.onload = init;
 ```
+
+***
+[⬅️ 2.vi. Model management](../wiki/Model-management)
