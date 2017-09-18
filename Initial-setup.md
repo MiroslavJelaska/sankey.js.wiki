@@ -7,7 +7,8 @@ Installed and up-to-date:
 * bower → bower should be globally installed. For installation instructions visit [bower.io](https://bower.io/).
 
 ## How to run project?
-Project uses ES6, and Webpack with Babel.
+Project uses ES6, and Webpack with Babel. First you need to setup _sankey_ project and then _preview_ project since the second one uses files generated in the first one.
+
 #### 1. Setup _sankey_ project (library itself)
 1. Change directory to _sankey.js/sankey_.
 2. Restore bower components.
