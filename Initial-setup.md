@@ -6,7 +6,7 @@ Installed and up-to-date:
 * webpack → Webpack should be globally installed. For installation instructions visit [webpack.js.org > getting-started](https://webpack.js.org/guides/installation/).
 * bower → bower should be globally installed. For installation instructions visit [bower.io](https://bower.io/).
 
-## How to run preview project?
+## How to run project?
 Project uses ES6, and Webpack with Babel.
 #### 1. Setup _sankey_ project (library itself)
 1. Change directory to _sankey.js/sankey_.
