@@ -8,8 +8,13 @@ Installed and up-to-date:
 
 ## How to run preview project?
 Project uses ES6, and Webpack with Babel.
-1. Change directory to _sankey.js/preview_
-2. __Restore npm packages.__
+#### 1. Setup _sankey_ project (library itself)
+1. Change directory to _sankey.js/sankey_.
+2. Restore bower components.
+```
+bower
+```
+3. Restore npm packages.
 ```
 npm install
 ```
@@ -18,16 +23,27 @@ _Tip:_ Instead of _npm_ you can also use [_yarn_](https://yarnpkg.com).
 ```
 yarn install
 ```
-3. __Run webpack__
+3. Transpale JavaScript code using webpack.
+```
+webpack
+```
+4. You're done. If you plan to modify source code take a look at ```webpack --watch``` which will continuously bundle your code when file change happens. [Find out more.](https://webpack.js.org/configuration/watch/#watch)
+#### 2. Setup _preview_ project
+1. Change directory to _sankey.js/preview_
+2. Restore npm packages.
+```
+npm install
+```
+3. Run webpack.
 
 ```
 webpack
 ```
-4. Run server from project root folder i.e. 'sankey.js'. There are many options available but here I will use node [__http-server__](https://www.npmjs.com/package/http-server).
+4. Run server from project root folder i.e. '_sankey.js_'. There are many options available but here I will use node [__http-server__](https://www.npmjs.com/package/http-server).
 ```
 http-server
 ```
-5. Visit localhost address. _http-server_ runs it by default on [http://127.0.0.1:8080](http://127.0.0.1:8080).
+5. Visit localhost address _sankey.js/preview/index.html_. _http-server_ runs it by default on [http://127.0.0.1:8080](http://127.0.0.1:8080).
 
 
 ## Load sankey.js and its dependancies.
