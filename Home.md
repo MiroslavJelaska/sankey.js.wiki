@@ -10,7 +10,7 @@ Points __from 1 to 3__ are important for those __interested in using__ this libr
 ### How to use?
 | # | Step details |
 | - | ------------ |
-| 1 | __Initial setup__ <ol><li>Load sankey.js, and its dependancies,</li><li>Define custom entities by extending _sankey.EntityBase_</li><li>Define custom shapes by extending _sankey.ShapeBase_ (Shapes are visual representation of entities)</li><li>Define _options_ (i.e. settings)</li><li>Load SVG images (only if they are needed for shapes)</li><li>Define d3.js _canvas_ that will be used for rendering</li></ol>|
+| 1 | __Initial setup__ <ol><li>Load sankey.js, and its dependancies.</li><li>Define custom entities by extending _sankey.EntityBase_</li><li>Define custom shapes by extending _sankey.ShapeBase_ (Shapes are visual representation of entities)</li><li>Define _options_ (i.e. settings)</li><li>Load SVG images (only if they are needed for shapes)</li><li>Define d3.js _canvas_ that will be used for rendering</li></ol>|
 | 2 | Create new _ModelManager()_ and use it to build your model. |
 | 3 | Pass your model to _sankey.renderModel(model, canvas, options)_. |
 
