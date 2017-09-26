@@ -46,6 +46,9 @@ http-server
 ```
 5. Visit localhost address _sankey.js/preview/index.html_. _http-server_ runs it by default on [http://127.0.0.1:8080](http://127.0.0.1:8080).
 
+| 👉 Tip|
+| ------ |
+| To avoid manual recompile on every file change run ```webpack --watch```. It will make webpack watch for file changes and recompile source code when change happens. To find out more take a look at [webpack.github.io > watch-mode](https://webpack.github.io/docs/tutorials/getting-started/#watch-mode) |
 
 ## Load sankey.js and its dependancies.
 Has following dependancies:
